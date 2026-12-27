@@ -1,0 +1,4 @@
+# 复制为 .npmrc 或放在用户级 ~/.npmrc，不要把发布 token 提交到仓库
+@bytehonor:registry=http://<nexus-host>/repository/npm-hosted/
+
+# //<nexus-host>/repository/npm-hosted/:_authToken=${NEXUS_NPM_TOKEN}
