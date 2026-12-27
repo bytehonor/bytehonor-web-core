@@ -85,7 +85,7 @@ export default createRequest({
 
 ## 发布到 Nexus 私服
 
-> Nexus 配置完成后启用。仓库地址：`http://<nexus-host>/repository/npm-hosted/`，scope 为 `@bytehonor`。
+> 私服 Nexus 地址：`https://maven.huajietaojin.cn/repository/npm-hosted/`，scope 为 `@bytehonor`（匿名可读，发布需要 npm-publisher 凭据）。
 
 ```bash
 cp .npmrc.example .npmrc   # 替换为真实 Nexus 地址
