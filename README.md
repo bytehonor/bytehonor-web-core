@@ -51,7 +51,7 @@ import { createSecret } from '@bytehonor/web-core'
 
 const secret = createSecret({ terminal: 'gauss' })
 secret.terminal()
-secret.sign('/sms/asset/list?x=1', Date.now(), token)
+secret.sign('/shs/asset/list?x=1', Date.now(), token)
 secret.temp(Date.now())
 secret.get(Date.now())
 ```

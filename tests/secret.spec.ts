@@ -24,8 +24,8 @@ describe('createSecret', () => {
 
   it('signs path without query string', () => {
     const secret = createSecret({ terminal: 'gauss' })
-    expect(secret.sign('/sms/asset/list?a=1&b=2', 1700000000000, 'tok')).toBe(
-      md5('/sms/asset/list&1700000000000&tok'),
+    expect(secret.sign('/shs/asset/list?a=1&b=2', 1700000000000, 'tok')).toBe(
+      md5('/shs/asset/list&1700000000000&tok'),
     )
   })
 

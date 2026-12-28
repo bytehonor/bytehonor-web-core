@@ -33,7 +33,7 @@ describe('createRequest', () => {
     const captured: { config?: any } = {}
     request.defaults.adapter = createFakeAdapter({ code: 0, data: { ok: true } }, captured)
 
-    const result = await request.get<{ ok: boolean }>('/sms/asset/list?type=1')
+    const result = await request.get<{ ok: boolean }>('/shs/asset/list?type=1')
     expect(result).toEqual({ ok: true })
 
     const config = captured.config
@@ -43,7 +43,7 @@ describe('createRequest', () => {
     const time = config.headers.get('X-Api-Time')
     expect(time).toBeTruthy()
     expect(config.headers.get('X-Api-Sign')).toBe(
-      secret.sign('/sms/asset/list?type=1', tunnelTime(time), 'fixed-token'),
+      secret.sign('/shs/asset/list?type=1', tunnelTime(time), 'fixed-token'),
     )
   })
 
